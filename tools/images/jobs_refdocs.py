@@ -1704,7 +1704,7 @@ L16 = ("It pains my heart to have deceived that man. But it was necessary for us
        "realm. But that has nothing to do with us, the people of Arata. We only wish to live here in peace. That "
        "is the will not of me alone but of every resident. Has it been ten years now since I moved to this "
        "settlement? I believe I can use the language of this land of the rising sun without difficulty. I "
-       "sometimes almost forget even my own true name, but I was called Sere. And I understand this country's "
+       "sometimes almost forget even my own true name, but I was called Sele. And I understand this country's "
        "circumstances too. Many have entered an age of rival warlords, each seeking the realm for himself, "
        "killing, plundering and attacking one another. To end so mad a world, that medicine should be of use. And "
        "once the realm is united in someone's hands, the things that threaten this settlement should grow fewer "
