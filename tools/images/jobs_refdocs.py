@@ -6667,7 +6667,7 @@ TO4_252 = [
     "Please put these to good use. I'll think more, too, about how I can",
     "help you and the others, Mifuyu-chan. But please, use these to",
     "exchange for money. I absolutely did not send them to you as weapons.",
-    "Well then, let's meet at Soichiro's third-year memorial service next.",
+    "Well then, let's meet at Eiichiro's third-year memorial service next.",
 ]
 JOBS += [
     dict(_MEMO, id="obj252-0", screen="reference 252 detail", note="Sakura Niimura's letter (ruled paper)",

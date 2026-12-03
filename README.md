@@ -109,6 +109,33 @@ Free LiveMaker 3 visual novel by New++ (freem game 19917, v2.0.0.4). The whole g
 This repo holds only the translation (scripts, tables, pictures, notes), never the game.
 
 
+## Text colours changed from the Japanese
+
+Each character's spoken lines are drawn in that character's own colour. In a few lines the Japanese game uses the wrong
+character's colour: for example a line of Chigaya's in Haruka's colour, in a scene where Haruka is not present. The English
+patch gives these lines the colour of the person who actually speaks. This is the only change. The words are translated as usual.
+
+Kept as in the Japanese on purpose, because the game may intend them: words quoted from another person drawn in that person's
+colour, a name drawn in its owner's colour, white text, and a few short lines where the speaker is not certain.
+
+Full list for agents and contributors: `patch/recolour.tsv` (checked by `tools/qa_check.py`). Audit of every scene:
+`work/bugs-2026-12-03/colour-audit/` (local).
+
+<details>
+<summary><b>Spoilers (character names and lines): the changed lines (click to open)</b></summary>
+
+| Line in English | Japanese colour | English colour |
+|---|---|---|
+| Chigaya: "Mm... Um... Which is it, I wonder..." (talking with Mifuyu in a café; Eden no Sakura Arc, "Woman to Woman") | Haruka | Chigaya |
+| Mifuyu: "...why are you so worried about **your own** flaws?" (same scene; "your own" means Chigaya) | Haruka | Chigaya |
+| Haruka: "Hey, Goto, this memo...!" | Chigaya | Haruka |
+| Chigaya: "Mm... Haruka?" | no colour | Chigaya |
+| Haruka: "I... I did meet her..." (answering Sakura) | Chigaya | Haruka |
+| Haruka: "Grandma, don't tell me the one who cut off Sakura-san's head was..." | Erika | Haruka |
+| Ise: "Roughly speaking, it's like a stimulant." | Eiichiro | Ise |
+
+</details>
+
 ## How this translation was made
 
 Short version: an AI translated it, one human set the rules, answered its questions and spot-checked the result.

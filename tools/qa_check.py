@@ -22,6 +22,10 @@ short (<= 8 characters, i.e. a keyword and not a whole sentence the JP itself le
 rev. 2026-09-26, O-66 (RULE1): a STYLE pair split around a moved name (e.g. `<STYLE ID="1">Seeing </STYLE>Haruka
 <STYLE ID="1">'s face...</STYLE>`) is SOFT, not hard: same set of plain style ids opened, ruby tags and all other
 tags identical, opens/closes balanced, no id opened fewer times than JP (split_style_ok). Every other tag difference stays HARD.
+rev. 2026-12-03, owner ruling (bugs-2026-12-02): colour slips of the Japanese source are recoloured in EN. Each one is a
+row of patch/recolour.tsv (file, line, from style id, to style id, reason). On that line only, EN <STYLE ID="to"> is read
+as <STYLE ID="from"> before the tag compare and reported SOFT; a row whose line no longer opens "to" is HARD (stale row).
+The list is also the README's "colour fixes" section source.
 """
 import os, re, sys, hashlib, csv
 from pathlib import Path
@@ -111,6 +115,7 @@ def main(lsbid):
     elif ref_jp.read_bytes() != ref_en.read_bytes():
         hard.append('.lsbref differs from lns/')
     names = load_glossary_names()
+    recolour = load_recolour()
     text_lines = 0
     for name in jp_files:
         if name not in en_files:
@@ -128,6 +133,23 @@ def main(lsbid):
                     hard.append(f'{where}: comment/command line changed')
                 continue
             tj, te = TAG.findall(j), TAG.findall(e)
+            rc = recolour.get((name, i))
+            if rc:
+                # id 0 = untagged text (the file's default style): from 0 = EN wraps it, to 0 = EN unwraps it.
+                # Check: every non-plain-STYLE tag identical, EN opens/closes balance, EN opens "to" (or, for to 0,
+                # no longer opens "from"); the plain STYLE tags are then skipped in the compare below.
+                to_tag, from_tag = f'<STYLE ID="{rc[1]}">', f'<STYLE ID="{rc[0]}">'
+                plain = lambda t: t.startswith(STYLE_CLOSE) or t.startswith(STYLE_OPEN) and 'RUBY=' not in t
+                fresh = (to_tag in te) if rc[1] != '0' else (from_tag not in te)
+                balanced = sum(1 for t in te if t.startswith(STYLE_OPEN)) == sum(1 for t in te if t.startswith(STYLE_CLOSE))
+                if not fresh:
+                    hard.append(f'{where}: patch/recolour.tsv row is stale (style {rc[0]} -> {rc[1]} not in EN)')
+                elif not balanced:
+                    hard.append(f'{where}: recoloured line has unbalanced STYLE tags')
+                else:
+                    tj = [t for t in tj if not plain(t)]
+                    te = [t for t in te if not plain(t)]
+                    soft.append(f'{where}: recoloured style {rc[0]} -> {rc[1]} (patch/recolour.tsv: {rc[2]})')
             if tj != te:
                 if sorted(tj) == sorted(te):
                     soft.append(f'{where}: tag ORDER differs (allowed when English word order moves a tagged name)')
@@ -182,6 +204,21 @@ def main(lsbid):
     for h in hard: print('HARD', h)
     for s in soft: print('soft', s)
     return 1 if hard else 0
+
+def load_recolour():
+    """patch/recolour.tsv: file<TAB>line<TAB>from_id<TAB>to_id<TAB>reason; '#' lines and the header are skipped.
+    Returns {(file, line): (from_id, to_id, reason)}."""
+    p = ROOT / 'patch' / 'recolour.tsv'
+    out = {}
+    if not p.exists():
+        return out
+    for row in p.read_text(encoding='utf-8').splitlines():
+        if not row.strip() or row.startswith('#') or row.startswith('file\t'):
+            continue
+        f = row.split('\t')
+        out[(f[0], int(f[1]))] = (f[2], f[3], f[4] if len(f) > 4 else '')
+    return out
+
 
 def load_glossary_names():
     out = []
