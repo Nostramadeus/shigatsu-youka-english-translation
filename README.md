@@ -102,6 +102,14 @@ What the original does: a typo in the script stores the progress of reference No
 entries overwrite each other, so No.137 can stay incomplete and its "complete" popup can be skipped. The patch gives No.137 its own
 progress value and carries over what an older save already had.
 
+**3. Two People entries were unreadable garbage** (fixed in patch-2026-12-04)
+
+What the original does: after "I Came to See You." (会いに来たよ。, Shigatsu Arc [Death Month]), the encyclopedia People entries
+unlocked for Sakura Niimura and Erina Goto show a screen of broken characters. In the game's own data files these two texts were saved
+in the wrong text encoding, and some characters were lost. Sakura's text is an earlier draft of her entry before it, which survives
+intact, so the English is complete. Erina's text breaks off after its first line in the original; the English keeps that line and a
+translator's note says the rest is missing.
+
 </details>
 
 
