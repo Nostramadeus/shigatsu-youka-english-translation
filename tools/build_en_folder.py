@@ -17,6 +17,7 @@ ship list are removed from the EN folder so it always equals work/ + ship-list.
 import hashlib
 import os
 import shutil
+import subprocess
 import sys
 import zipfile
 from datetime import datetime, timezone
@@ -31,6 +32,9 @@ SKIP_F2 = ROOT / 'tools' / 'harness' / 'work' / 'loose' / '000000F2.lsb'
 SKIP_1C = ROOT / 'tools' / 'harness' / 'work' / 'loose' / '0000001C.lsb'
 NEVER = set()  # the harness skip builds are refused by HASH (below), so a translated 0000001C / 000000F2 can ship
 KEEP = {'live.dll', 'Readme.txt', 'save.dat', 'SS', 'README-EN.txt'}
+# loose files from patch/ added to the zip root; a missing README-*.txt refuses packaging
+EXTRAS = ('README-EN.txt', 'README-BEFORE-PLAYING.txt', 'README-ABOUT-JUMPSCARES.txt',
+          'README-UNGARBLED-ENCYCLOPEDIA-TEXT.txt', 'Play (fullscreen).cmd')
 
 
 def md5(p):
@@ -90,12 +94,20 @@ def main(argv):
     if '--zip' in argv:
         if pending:
             sys.exit('REFUSING to package: ship-list files are missing')
+        # 2026-12-06: a missing player README is an error, not a silent skip
+        missing = [e for e in EXTRAS if e.startswith('README-') and not (ROOT / 'patch' / e).exists()]
+        if missing:
+            sys.exit(f'REFUSING to package: patch/ is missing {missing}')
+        # 2026-12-06: the built tables must pass the mojibake check (six People cells stay garbled as in the original)
+        if subprocess.run([sys.executable, str(ROOT / 'tools' / 'verify_db_tables.py'),
+                           '--base', str(EN_DIR / 'データベース')]).returncode:
+            sys.exit('REFUSING to package: tools/verify_db_tables.py failed')
         out = Path(os.environ.get('SY_PATCH_DIR', str(ROOT / 'patch'))) / f'shigatsu-youka-en-patch-{datetime.now(timezone.utc).date().isoformat()}.zip'
         out.parent.mkdir(exist_ok=True)
         with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
             for rel in shipped:
                 zip_entry(z, WORK / rel, rel)
-            for extra in ('README-EN.txt', 'README-BEFORE-PLAYING.txt', 'README-ABOUT-JUMPSCARES.txt', 'Play (fullscreen).cmd'):
+            for extra in EXTRAS:
                 f = ROOT / 'patch' / extra
                 if f.exists():
                     zip_entry(z, f, extra)

@@ -44,6 +44,8 @@ Notes
     This follow-up was checked without launching the game; it was not visually playtested.
   - No human has played the entire final English build. Please report unexpected Japanese
     with a screenshot at the translation repository's Issues page.
+  - An encyclopedia entry turns into unreadable characters? The Japanese game does that too.
+    See README-UNGARBLED-ENCYCLOPEDIA-TEXT.txt (spoilers) for the decoded English.
   - The two words on the window toolbar are part of the game engine and stay Japanese:
       終了 = Quit        画面切替 = Screen switch (windowed / full screen; see README-BEFORE-PLAYING)
   - Windows Defender sometimes flags the original exe. Nothing in this patch touches the exe.

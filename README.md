@@ -38,6 +38,7 @@ Good to know:
 - **Updating the patch:** unzip the new one over the old. Saves keep working.
 - **Japanese text left somewhere?** Screenshot it (Win+Shift+S) and open an issue here.
 - **A year or a number looks wrong?** It may be in the original too. See "Not sure" right below.
+- **An encyclopedia entry turns into unreadable characters?** The Japanese game does that too. See "Not sure: encyclopedia entries that turn unreadable" below.
 
 ## Not sure: numbers that do not add up in the original
 
@@ -61,6 +62,76 @@ Not on this list because they are consistent: the encyclopedia entries that spea
 (a thirteenth-year memorial falls twelve years after a death: 788 + 12 = 800).
 
 </details>
+
+## Not sure: encyclopedia entries that turn unreadable
+
+In the Japanese game, six entries on the People tab of the encyclopedia turn into unreadable characters partway through
+(one of them from the start).
+
+We do not know for certain whether the author meant this. But the game seems to use unreadable text on purpose in other places,
+and the game's own guide character says unreadable items can appear in the encyclopedia.
+So **the English shows these entries exactly like the original**: the readable part in English, then the same unreadable characters.
+Patch-2026-12-04 showed clean English in all six; earlier patches in four of them.
+This is not a broken install. If an entry turns unreadable for you, check the list below before reporting it.
+The decoded text is also in `README-UNGARBLED-ENCYCLOPEDIA-TEXT.txt` in the patch zip.
+
+Spoilers: one fold per entry, in the order of the game's arcs. Open an entry only after you have read the scenario named on it.
+
+<details>
+<summary><b>Erina Goto: Jusatsu Arc [Killing by Curse], "Infection"</b></summary>
+
+**Where the readable part stops:** in the middle of a name: "...slashed by someone, Natsumi Kogo" (古郡なつ); only the closing full stop is readable after it
+
+**The whole entry, decoded into English:** When Natsumi Kogori's neck is slashed by someone, there is a description that reads as though an intuition like Natsumi Kogori's has come to her.
+
+</details>
+
+<details>
+<summary><b>Natsumi Kogori: Jusatsu Arc [Killing by Curse], "Infection"</b></summary>
+
+**Where the readable part stops:** after "...but, with nothing she can do" (なすすべなく)
+
+**The whole entry, decoded into English:** On Erina Goto's advice she makes a false telephone call to Haruka Niimura. That is not because she cannot trust Haruka Niimura but because she trusts Erina Goto, and she has not thrown away her faith in Haruka Niimura. Immediately afterward, though, she senses danger from a strange figure that appears out of nowhere, and is beheaded with nothing she can do.
+
+</details>
+
+<details>
+<summary><b>Haruka Niimura: Meicho Arc [Clear Sign], "Dream Racing to the Past" (New Route)</b></summary>
+
+**Where the readable part stops:** in the middle of a word: "...Natsumi Kogori Dro" (古郡なつみがドロー)
+
+**The whole entry, decoded into English:** On the night of the day Natsumi Kogori moves into the Niimura house, she is told that Natsumi Kogori has found a drug called Droga. Immediately afterward a loud sound and a caller in the middle of the night turn her fate around once again.
+
+</details>
+
+<details>
+<summary><b>Eiichiro Niimura: Wabigoto Arc [Apology], "Cracks"</b></summary>
+
+**Where the readable part stops:** after "...died. At that moment, from somewhere, a roar" (どこからか轟音が)
+
+**The whole entry, decoded into English:** He climbed a tree to get the balloon Natsumi Kogori had let fly, and fell. He twisted his body because Natsumi Kogori was about to be caught beneath him, but unluckily that caused his neck to be pierced by a fence, and he died. One view also holds that at that moment a roar rang out from somewhere, which startled him and made his hand slip.
+
+</details>
+
+<details>
+<summary><b>Sakura Niimura: Shigatsu Arc [Death Month], "I Came to See You."</b></summary>
+
+**Where the readable part stops:** nothing is readable; the entry is unreadable from its first character. Note: The decoded text is a near-copy of her entry just before it.
+
+**The whole entry, decoded into English:** Just before the Megasawa City affair, she met Mifuyu Niimura and was asked whether those who had bullied Haruka Niimura could be killed, but she admonished her that it was impermissible in every way and did not take it on. Yet according to Mifuyu Niimura, a few days later the items that made the Megasawa City case possible arrived from Sakura Niimura. In the end no killing happened in the Shigatsu Arc route, but Mifuyu Niimura confessed it to Erika Niimura. Mifuyu Niimura's view is that Sakura Niimura apparently overheard that confession and killed herself out of guilt.
+
+</details>
+
+<details>
+<summary><b>Erina Goto: Shigatsu Arc [Death Month], "I Came to See You."</b></summary>
+
+**Where the readable part stops:** after its first line: "...who should be dead, a divine messenger" (死んだはずの新村サクラが神使)
+
+**The unreadable part:** After its readable first line, the unreadable part is a cut-off copy of the start of Sakura Niimura's unreadable entry from the same scenario. Nothing of Erina's own text is in it.
+
+</details>
+
+A few characters are lost in the original data; the English fills them from context.
 
 ## Bugs of the original game that the patch fixes
 
@@ -101,14 +172,6 @@ is unread, or a hidden route you read to the end that still says "Broken off". R
 What the original does: a typo in the script stores the progress of reference No.137 in the place that belongs to No.136. The two
 entries overwrite each other, so No.137 can stay incomplete and its "complete" popup can be skipped. The patch gives No.137 its own
 progress value and carries over what an older save already had.
-
-**3. Two People entries were unreadable garbage** (fixed in patch-2026-12-04)
-
-What the original does: after "I Came to See You." (会いに来たよ。, Shigatsu Arc [Death Month]), the encyclopedia People entries
-unlocked for Sakura Niimura and Erina Goto show a screen of broken characters. In the game's own data files these two texts were saved
-in the wrong text encoding, and some characters were lost. Sakura's text is an earlier draft of her entry before it, which survives
-intact, so the English is complete. Erina's text breaks off after its first line in the original; the English keeps that line and a
-translator's note says the rest is missing.
 
 </details>
 
