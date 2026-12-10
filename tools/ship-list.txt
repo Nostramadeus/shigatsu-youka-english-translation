@@ -446,7 +446,12 @@
 データベース/編.tsv
 データベース/雑談リスト2.tsv
 データベース/雑談リスト3.tsv
-ノベルシステム/シナリオ回想/初期化.lsb   # F13 text-log spacing: face ＭＳ Ｐ明朝 + PR_FONTCHANGEABLED 0 (sh tools/apply_labels.sh "ノベルシステム/シナリオ回想/初期化.lsb" "patch/labels-シナリオ回想_初期化.tsv"). Back on 2026-11-03 after an owner-approved on-screen A/B (work/feedback-20261103/lane1/test: A wide spacing, B1 invalid (another window covered the game), B2 + B3 English, normal spacing, right-click menu path). Was reverted 2026-09-26 for N1 (blank log in mouse run 2), not reproduced.
+ノベルシステム/シナリオ回想/初期化.lsb   # F13 text-log spacing: face ＭＳ Ｐ明朝 + PR_FONTCHANGEABLED 0 (sh tools/apply_labels.sh "ノベルシステム/シナリオ回想/初期化.lsb" "patch/labels-シナリオ回想_初期化.tsv"). Back on 2026-11-03 after an owner-approved on-screen A/B (work/feedback-20261103/lane1/test: A wide spacing, B1 invalid (another window covered the game), B2 + B3 English, normal spacing, right-click menu path). Was reverted 2026-09-26 for N1 (blank log in mouse run 2), not reproduced. Since 2026-12-11 also patch/fix-初期化.py: wheel-down at the bottom closes the log like Esc.
+# Wheel-up opens the Text Log instead of the engine quick log (2026-12-11, FIX1-Q3). Built by
+# sh tools/apply_labels.sh "<path>" (no map; patch/fix-アイドル時.py, patch/fix-終了待ち.py). The two ship together:
+# アイドル時 posts the user event "textlog", 終了待ち calls ノベルシステム\■シナリオ回想.lsb:0 for it.
+ノベルシステム/メッセージボックス/アイドル時.lsb
+ノベルシステム/メッセージボックス/終了待ち.lsb
 グラフィック/システム/固定中.lcm   # FIX1 2026-09-26 (F8): the LiveCinema text layer "固定中" -> "Pinned" (4 layers, same 6-byte length, nothing else changed)
 # FIX1 2026-09-26 (F9): 実況 trigger positions rescaled to the English totals (tools/charcount_write.py; text column unchanged JP)
 データベース/実況/101.tsv

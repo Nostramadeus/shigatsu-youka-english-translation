@@ -34,9 +34,10 @@ Good to know:
 - **Boxes instead of letters?** Set Windows' system locale to Japanese (or run the exe through Locale Emulator) and add the Japanese language pack.
 - **An optional timed encyclopedia screamer exists.** `README-ABOUT-JUMPSCARES.txt` explains its trigger and the game's own switch. That switch is not a promise that all later sudden pictures or loud sounds are disabled.
 - **Do not use the game's own full-screen button** (second button on the toolbar). It resizes every other window. Use Magpie instead: `README-BEFORE-PLAYING.txt` in the zip explains it.
-- **Reading back old lines: use the log button, not the mouse wheel.** Scrolling the wheel up opens the engine's own
-  quick log, which spaces English letters far apart (the patch cannot reach that box). The log button, or right-click
-  menu → Text Log, opens the game's log screen, which reads normally in English. (Tip from a player, thank you.)
+- **Reading back old lines: scroll the mouse wheel up.** Wheel-up opens the game's Text Log screen
+  (the same one as the log button or right-click menu → Text Log), which reads normally in English. Scroll down to the
+  newest line and give the wheel one more notch down to close it and return to the story. The Up arrow key still opens
+  the engine's quick log, which spaces English letters far apart. (Thanks to the player who reported it.)
 - **Do not look the game up online.** Store pages and wikis spoil its length and structure in the first paragraph.
 - **Updating the patch:** unzip the new one over the old. Saves keep working.
 - **Japanese text left somewhere?** Screenshot it (Win+Shift+S) and open an issue here.
