@@ -128,8 +128,8 @@ JOBS = [
     dict(id="scene-ref-buttons", screen="scene (reference prompt buttons)", style="gothic", erase="flat",
          items=[(S + "リファレンス見る.gal", "View"), (S + "リファレンス見るs.gal", "View"),
                 (S + "リファレンス見ない.gal", "Not now"), (S + "リファレンス見ないs.gal", "Not now")], new=True),
-    dict(id="scene-log-overlay", screen="scene (log overlay)", style="gothic", erase="alpha", lines=2, stroke=2,
-         items=[(S + "ログ表示中.gal", "Viewing the log\nRight-click to close")], new=True),
+    # scene-log-overlay (ログ表示中.gal, "Viewing the log / Right-click to close") RETIRED 2026-12-13: the heavy gothic
+    # version hid the log text behind it; the picture is now drawn by tools/images/log_overlay.py in the original's style.
     dict(id="scene-yes-no", screen="scene prompts", style="brush", erase="inpaint", caps=False,
          stroke=0,
          items=[(S + "はい.gal", "Yes", {"color": "#7a1414"}), (S + "はいs.gal", "Yes", {"color": "#942724"}),
