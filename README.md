@@ -4,24 +4,9 @@
 
 ![Translation status](status.svg)
 
-> ## 📖 Prefer to read it as a web page? No jumpscares, nothing moves.
-> **https://nostramadeus.github.io/shigatsu-youka-reader/** is a rough static reader in English or Japanese, made mainly for my own use
-> to get the general story without the scares. **It has known mistakes**, including reported extra or mismatched scene text and
-> broken scenes or links. It does not faithfully reproduce every game branch, and I do not plan to fix every reader issue.
-> Use the English-patched game for the intended scene order, choices and presentation. The reader has no sound, timing, screen shakes
-> or screamer. Browser progress has export / import buttons.
->
-> ![What the reader looks like](reader-explainer.svg)
-
-**Story translation complete; reference repairs updated 2026-10-25.** The newest patch fixes reference documents and UI text missed in earlier builds. See the [release notes](https://github.com/Nostramadeus/shigatsu-youka-english-translation/releases/latest) for the exact scope and remaining limits.
-
-**Counter and layout follow-up (2026-10-29).** Every scene, hidden-route and reference character total shown by the game is now English (the "6743/4301 chars (156%)" plates), the scenario synopsis boxes no longer cut off their text, and the break-off dialog fits its English captions. Checked on the compiled data and with automated tests, not by an on-screen playthrough; see the release notes.
-
-**Side text found late, now translated (2026-11-13, second patch of that day).** About 30,000 characters of side text had been set aside early in the project and never picked up again; a bug report led us to them. They are English now, checked line by line against the Japanese by a second pass. The same patch puts the register pictures of one scene and seven more story pictures (documents and notes shown in scenes) into English, and adds a small English caption to every arc logo (the Japanese logo art stays). Layout: long reply buttons in the chat screen now take two lines where earlier patches cut them off on the right, the chat text box holds five lines so no page needs an extra click, and three interface strings that had stayed Japanese are English. Still Japanese for now: three story pictures whose text stands tilted and is mostly cut off by the picture edge (a letter, a newspaper page, a web news page); their translations exist and the pictures follow in a later patch.
-
 **Known Japanese leftovers (on purpose).** Some original artwork remains: the original cropped reference previews, Japanese flashing red background text, title logos, a handwritten signature, unsolved puzzle pieces of the report puzzles that carry no extra writing (their solved page is in English; the 18 sheets with a handwritten note over the page are translated), and narrow edge-on or unreadable incidental art. The previews and red backgrounds retain the original game's artwork and atmosphere; readable reference documents are translated separately. In one screen, a "Gimmick" header such as 移動 (move) also stays Japanese because the game uses that text as file names; Help explains the mechanic in English. These exceptions are not evidence that every unmodified image is textless.
 
-**One honest gap.** Every line was checked against the Japanese by a second AI pass, but no human has yet played the final stretch of the game in English. The earlier parts were spot-played during translation. Anything that reads oddly, open an issue with a screenshot.
+**Played through in English.** Every line was checked against the Japanese by a second AI pass, and a player has finished the whole game in English, reporting bugs along the way that went into the patches. Anything that reads oddly, open an issue with a screenshot.
 
 ## Play it in English: 3 steps
 
@@ -29,6 +14,15 @@
 2. **Download the newest patch zip** from https://github.com/Nostramadeus/shigatsu-youka-english-translation/releases/latest .
    Unzip EVERYTHING in it into the game folder, next to `死月妖花～四月八日～.exe`. Overwrite when asked.
 3. **Start the exe.** That is it. No game file is modified; the engine loads the loose English files.
+
+> ## ⚖️ Points: English gives you about twice as many as Japanese
+> The game pays points for the characters you read. English needs about **2.3 times** as many characters as Japanese
+> for the same scene, so you earn far more points than a Japanese player does.
+> The author meant points to run short: the in-game guide says you cannot unlock every point-spending reference,
+> and suggests comparing notes with other players who unlocked different ones.
+> With English points you can unlock them earlier than the author planned, and they can reveal things early.
+> **To keep the intended pace, spend only about half of your points.** The rest stays saved for later.
+> We left the payout unchanged on purpose: changing how the game counts points risks breaking it.
 
 Good to know:
 - **Boxes instead of letters?** Set Windows' system locale to Japanese (or run the exe through Locale Emulator) and add the Japanese language pack.
@@ -210,6 +204,24 @@ Full list for agents and contributors: `patch/recolour.tsv` (checked by `tools/q
 | Ise: "Roughly speaking, it's like a stimulant." | Eiichiro | Ise |
 
 </details>
+
+## Web reader (no jumpscares, nothing moves)
+
+**https://nostramadeus.github.io/shigatsu-youka-reader/** is a rough static reader in English or Japanese, made mainly for my own use
+to get the general story without the scares. **It has known mistakes**, including reported extra or mismatched scene text and
+broken scenes or links. It does not faithfully reproduce every game branch, and I do not plan to fix every reader issue.
+Use the English-patched game for the intended scene order, choices and presentation. The reader has no sound, timing, screen shakes
+or screamer. Browser progress has export / import buttons.
+
+![What the reader looks like](reader-explainer.svg)
+
+## Past updates
+
+**Story translation complete; reference repairs updated 2026-10-25.** The newest patch fixes reference documents and UI text missed in earlier builds. See the [release notes](https://github.com/Nostramadeus/shigatsu-youka-english-translation/releases/latest) for the exact scope and remaining limits.
+
+**Counter and layout follow-up (2026-10-29).** Every scene, hidden-route and reference character total shown by the game is now English (the "6743/4301 chars (156%)" plates), the scenario synopsis boxes no longer cut off their text, and the break-off dialog fits its English captions. Checked on the compiled data and with automated tests, not by an on-screen playthrough; see the release notes.
+
+**Side text found late, now translated (2026-11-13, second patch of that day).** About 30,000 characters of side text had been set aside early in the project and never picked up again; a bug report led us to them. They are English now, checked line by line against the Japanese by a second pass. The same patch puts the register pictures of one scene and seven more story pictures (documents and notes shown in scenes) into English, and adds a small English caption to every arc logo (the Japanese logo art stays). Layout: long reply buttons in the chat screen now take two lines where earlier patches cut them off on the right, the chat text box holds five lines so no page needs an extra click, and three interface strings that had stayed Japanese are English. Still Japanese for now: three story pictures whose text stands tilted and is mostly cut off by the picture edge (a letter, a newspaper page, a web news page); their translations exist and the pictures follow in a later patch.
 
 ## How this translation was made
 
