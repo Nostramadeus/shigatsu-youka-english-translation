@@ -15,14 +15,18 @@
    Unzip EVERYTHING in it into the game folder, next to `死月妖花～四月八日～.exe`. Overwrite when asked.
 3. **Start the exe.** That is it. No game file is modified; the engine loads the loose English files.
 
-> ## ⚖️ Points: English gives you about twice as many as Japanese
+> [!IMPORTANT]
+> ### ⚖️ Points: English gives you about twice as many as Japanese
 > The game pays points for the characters you read. English needs about **2.3 times** as many characters as Japanese
 > for the same scene, so you earn far more points than a Japanese player does.
+>
 > The author meant points to run short: the in-game guide says you cannot unlock every point-spending reference,
 > and suggests comparing notes with other players who unlocked different ones.
-> With English points you can unlock them earlier than the author planned, and they can reveal things early.
-> **To keep the intended pace, spend only about half of your points.** The rest stays saved for later.
-> We left the payout unchanged on purpose: changing how the game counts points risks breaking it.
+>
+> I left the points as they are on purpose. A single-player game should not need other players to show you all of
+> its content, and in English there are few people to compare notes with.
+>
+> **If you want the intended pace, spend only about half of your points.** The rest stays saved for later.
 
 Good to know:
 - **Boxes instead of letters?** Set Windows' system locale to Japanese (or run the exe through Locale Emulator) and add the Japanese language pack.
