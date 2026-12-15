@@ -40,6 +40,11 @@ with nothing to count or write down.
 - Copy it again after every patch update: a new patch puts the normal file back. To undo, unzip the patch again.
 - It changes only the 8 per-arc point multipliers in `編.tsv`. No game script is touched.
 
+**Spoilers without the add-on.** Letter references only appear once you reach their scene. Report references and side
+tales do not wait for the story: they unlock by how many letters and reports you have finished. With English points you
+can reach many of them several arcs early, and some of them answer mysteries the main story only answers later.
+If you want to avoid that, use the add-on, or leave report references and side tales for later.
+
 Good to know:
 - **Boxes instead of letters?** Set Windows' system locale to Japanese (or run the exe through Locale Emulator) and add the Japanese language pack.
 - **An optional timed encyclopedia screamer exists.** `README-ABOUT-JUMPSCARES.txt` explains its trigger and the game's own switch. That switch is not a promise that all later sudden pictures or loud sounds are disabled.
