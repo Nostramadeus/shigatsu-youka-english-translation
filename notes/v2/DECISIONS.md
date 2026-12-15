@@ -339,7 +339,7 @@ all 4 ids | cell-initial U+3000 after {PAUSE} | U+3000 kept | ASCII | CORE A ind
 00000989:00000992:371,501 | name-first JP sentences | O-66 split STYLE pairs | n/a | coloured style 0 | yes
 00001B8E:28,43,49,84,96; 00002007:129,212; 00001AE8:56,58,98,114,134 | unstyled name / お前 in the other speaker's colour slot used as second person | "you"/"your" in the slot (vocatives keep the name: 00001B8E:96 "Goto", 00002007:40,58,167, 00001AE8:32,56,80,84,126 "Mifuyu(-san)") | the name everywhere | UNTR4S-B 茜 rule | yes
 00002007:79,203 | 茜 (STYLE 1) as Mifuyu's second person | "you" / "your" | "Akane" | same rule; vocatives 30, 55, 185 keep "Akane" | yes
-00001B8E:28 | さっきザッハでおごったばかりだろ (payer unstated) | "I just treated you at Zahha" | "you just treated" | 43 (Haruka finds being treated by Goto creepy) fixes the payer; GRAMMAR gap | yes
+00001B8E:28 | さっきザッハでおごったばかりだろ (payer unstated) | "I just treated you at Zahha" | "you just treated" | 43 (Haruka finds being treated by Goto creepy) fixes the payer; GRAMMAR gap | yes [SUPERSEDED 2026-12-15: ザッハ = Xahha (the sign spelling), shipped text now says Xahha; OWNER-RULINGS O-78]
 00001B8E:22 | 御神木 | "goshinboku" | the sacred tree | lock O-70 (no TN) | yes
 00001B8E:93 | 超炭酸ボンバー | "Super Soda Bomber" | - | shipped 0000092D | yes
 00001B8E:85 | お告げ | "revelation" | "oracle" | GLOSSARY "an oracle / a revelation" | yes
@@ -506,7 +506,7 @@ all ids | cell-initial U+3000 after {PAUSE} | U+3000 kept | ASCII | CORE A inden
 00002306:133 | <STYLE 1>お前</STYLE> (Ryoji to Akane) | "You" in the span | - | same | yes
 00001BDA | Goto's interior monologue, JP non-past | present for her running thoughts (judgments, questions to herself); past only for the remembered table scene | all past | NARRATIVE TENSE (a) + (b); the block is a running commentary | yes
 00001BDA:26 | 天才少女 | "genius girl" | - | shipped refrain (QP7C-04) | yes
-00001BDA:60 | ザッハ | "Zahha" | - | shipped | yes
+00001BDA:60 | ザッハ | "Zahha" | - | shipped | yes [SUPERSEDED 2026-12-15: ザッハ = Xahha (the sign spelling), shipped text now says Xahha; OWNER-RULINGS O-78]
 00001BDA:29 | たかがストラップ、されどストラップ | "It's just a strap, but a strap all the same." | - | set phrase たかがXされどX | yes
 00000B6F:00000B85.lns:188 | 絶対にたどり着いて見せる！ (犯人) | I'm going to reach them, no matter what! | I will surely reach (the culprit)! | singular "them" for a culprit whose identity and gender the narrator does not know; repeating "the culprit" a third time in two cells reads as stilted | yes
 00000B6F:00000B85.lns:405 | 『未必の故意』 | 'reckless intent' | 'dolus eventualis' / 'willful negligence' | shipped the rendering the pack's V234 row proposes; V234 stays open | yes
@@ -610,7 +610,7 @@ all ids | cell-initial U+3000 after {PAUSE} | U+3000 kept | ASCII | CORE A inden
 00001BEE:49 | <STYLE 2>お前</STYLE> (Haruka to Goto) | "You..." in the span | - | same | yes
 00001BEE | ワンピース / パーカー / ショートパンツ / 色気 / 改造計画 | "dress(es)" / "hoodie" / "shorts" / "sex appeal" / "a project to make me over" | "one-piece" | US clothing words | yes
 00001BEE:89 | あは | "Ha!" | - | P9 pre-ruling lock | yes
-00001BEE:95 | ザッハのクリスマスタワーパフェ | "Zahha's Christmas tower parfait" | - | shipped ザッハ "Zahha" | yes
+00001BEE:95 | ザッハのクリスマスタワーパフェ | "Zahha's Christmas tower parfait" | - | shipped ザッハ "Zahha" | yes [SUPERSEDED 2026-12-15: ザッハ = Xahha (the sign spelling), shipped text now says Xahha; OWNER-RULINGS O-78]
 00001BF7:62,76,91,99 | 茅萱ちゃん (Mifuyu) as second person in Chigaya's slot | "you"; vocatives keep "Chigaya-chan" (32,40); 148 (Mifuyu alone, 3p) "Chigaya-chan" | - | UNTR4S-B rule | yes
 00001BF7:46,70 | ふふ / ふふふ (Mifuyu) | "Heh" / "Heh heh heh" | - | lock ふふ "Heh" (story); UNTR6S row | yes
 00001BF7:50,53 | お雑煮 | "ozoni", no TN | - | GLOSSARY; O-70 (culture noun, no note) | yes
@@ -1139,7 +1139,7 @@ all ids | cell-initial U+3000 after {PAUSE} | U+3000 kept | ASCII | CORE A inden
 00000F9F:00000F9F-00000FAB.lns:627 | 「そうですね……」 | "You're right..." | "I suppose so..." | GLOSSARY function lock: そうだね answering a stated opinion = "You're right..."; Goto answers Natsumi's stated plan; her doubt is carried by the next cell and the narration | yes
 00000F0D:00002056.lns:132 | 何なのよ……！ | What is all this...! | What is it...! | no shipped row in the replay TSV for this cell; fresh in the shipped Natsumi voice of the neighbouring cells | yes
 00000F0D:00002056.lns:80 | 春花のお父さん | <STYLE ID="6">Haruka's</STYLE><STYLE ID="1"> dad... | shipped 0000057B kept 's outside the span | words pasted byte for byte; only the 's moved inside the name span per the carried lock ("'s inside the name span"); 111 keeps 's outside because there it is "has", not a possessive | yes
-00000F0D:00002056.lns:72 (and every continuation cell in 0F19/100C whose next cell opens with U+3000) | 「ザッハじゃないのか！？ | "You're not at Zahha!? (no trailing space) | trailing ASCII space | shipped replay row has no space; the next cell's U+3000 indent carries the gap; applied the same way throughout | yes
+00000F0D:00002056.lns:72 (and every continuation cell in 0F19/100C whose next cell opens with U+3000) | 「ザッハじゃないのか！？ | "You're not at Zahha!? (no trailing space) | trailing ASCII space | shipped replay row has no space; the next cell's U+3000 indent carries the gap; applied the same way throughout | yes [SUPERSEDED 2026-12-15: ザッハ = Xahha (the sign spelling), shipped text now says Xahha; OWNER-RULINGS O-78]
 00000F0D:00000F19.lns:411 | 古村(STYLE10)秋菜(STYLE11)っていいます」 | <STYLE ID="10" RUBY="ふるむら">My name's Akina </STYLE><STYLE ID="11" RUBY="あきな">Komura</STYLE><STYLE ID="3">."</STYLE> | spans moved with the names (11 before 10) | kept the JP span order and given-name-first wording by reassigning words to spans; 10/11/3 share one colour and the two rubies are reading rubies the build drops | yes
 00000F0D:0000100C.lns:177, 378 | 春花ちゃん…山籠 / 君のような幼気な少女 | ruled English with the STYLE spans moved with the words (6 before 5; 13 before 3) | reword to keep span order | rulings-P16 strings pasted; qa_check reports "tag ORDER differs (allowed when English word order moves a tagged name)", soft | yes
 00000F0D:00000F19.lns:191 | ――と、 | ―And then, (trailing space; next box opens lowercase "several police cars...") | separate sentence | the JP sentence runs across the MESOFF/MESON box change | yes
@@ -1361,19 +1361,19 @@ labels (00001C68, 00001C7B, 0000198D, 000019C5, 00001AC7, 00001AD8, 00001B3B, 00
 00002187:00002187-00002189.lns:8:26 | 線香も焼香もない | "there are no incense sticks and no offering of incense" | "no incense, no incense" | two distinct JP items kept distinct | yes
 00002187:00002187-00002189.lns:8:6 | 天からの恵みの薬 | "a blessing bestowed by..." (lowercase, no quotes) | 'Blessing' | ordinary word here, not the 00000F24 『恵み』 term | yes
 0000218D:0000218D-0000218F.lns:8:18-20 | その本には、/『…』/と言った旨が書かれている。 | "In that book," / '...' / "is written, or words to that effect." | "That book says words to the effect of" | keeps the three-cell order with the quoted rule in the middle cell | yes
-0000218D:0000218D-0000218F.lns:8:26 | 「あの、晃さん……。 | "Uh, Ko-san... " | "Um, Ko-san..." | GLOSSARY あの (hesitation before an address) = "Uh", locked per function | yes
+0000218D:0000218D-0000218F.lns:8:26 | 「あの、晃さん……。 | "Uh, Ko-san... " | "Um, Ko-san..." | GLOSSARY あの (hesitation before an address) = "Uh", locked per function | yes [SUPERSEDED 2026-12-15: 晃 = Akira (ruby あきら), shipped text now says Akira; OWNER-RULINGS O-79]
 00002193:00002193-00002195.lns:8:22 | でも、どうして殺すのかは分からない | "But I don't know why they're killed." | "why we kill them" | JP has no subject; a "we" would assert Ko's own involvement | yes
 00002193:00002193-00002195.lns:8:26 | 何とひどい 掟 だろう | "What a cruel law that is" (ruby tag on "law") | "the law" | article moved outside the span for English grammar; tag parity kept | yes
 00002193:00002193-00002195.lns:8:33 | 今から340年ほど前の祀耀340年三月―― | "About 340 years ago: March, Shiyo 340―" | "March, Shiyo 340, about 340 years before now―" | JP order kept; date form per the SIDE2 ruling | yes
 00002199:00002199-0000219B.lns:8:6-9 | 晃さんは言った。/ それが…？　と。/ 私は答えた。/ …、と。 | bare reported speech after "said:" / "answered:", no quotes | quoted dialogue | the JP prints no 「」: bare stays bare (CORE A) | yes
 00002199:00002199-0000219B.lns:8:21-24 | 『死月妖花』 / 死の月 / 死月 | 'Shigatsu Youka' / "the month of death" | a TN on the 死月 = 四月 homophone | ruled terms; the line's own gloss carries the sense; no TN ruled (O-70) | yes
 00002199:00002199-0000219B.lns:8:30 | 代表者 (ドローガを持たせ…献上させる) | "The representative will carry Droga..." | "He will be given Droga..." | the record's plan does not gender the envoy; kept open without a contortion | yes
-0000219F:0000219F-000021A1.lns:8:25 | 晃さんとお母さんの亡骸 | "the remains of Ko-san and Mother" | "his mother" | V624: お母さん here means the mother-in-law; rendered like お義母さん ("Mother") so no false contrast appears | yes
+0000219F:0000219F-000021A1.lns:8:25 | 晃さんとお母さんの亡骸 | "the remains of Ko-san and Mother" | "his mother" | V624: お母さん here means the mother-in-law; rendered like お義母さん ("Mother") so no false contrast appears | yes [SUPERSEDED 2026-12-15: 晃 = Akira (ruby あきら), shipped text now says Akira; OWNER-RULINGS O-79]
 0000219F:0000219F-000021A1.lns:8:13, 8:22 | 首を突っ込む (twice) | "how terrible a thing I had involved myself in" / "If I involved myself any further" | "stuck my neck into" | set phrase, no one notices the image; same English both times | yes
 0000219F:0000219F-000021A1.lns:8:28-30 | ヴェルジ様は、この集会場に安置されている。… | present tense box ("Lady Verde is enshrined in this meeting hall.") inside a past narration | past | standing facts still true at the telling (STYLE Q1087 c) | yes
 000021A5:000021A5-000021A7.lns:8:1, 8:6, 8:9, 8:15 | その者 / この者 | "The visitor" / "This visitor's" / "such a visitor" | "that person" / "he" | the narration keeps its distance and no gender word before the man is shown and named; この人 = "this person", この男 (8:96) = "this man" kept distinct | yes
 000021A5:000021A5-000021A7.lns:8:58-64 | 訛りが飯沢県の話し方 | his lines stay plain formal English; the accent exists only in the narration | write an accent into his lines | CORE B dialect row (Q843 settled by STYLE 09-25: a dialect named in narration only stays unwritten) | no
-000021A5:000021A5-000021A7.lns:8:33 | 『荒田集落代表　新村晃』 | 'Arata Settlement Representative　Ko Niimura.' (U+3000 kept) | ASCII space | signature layout (CORE A layout alignment); soft row | yes
+000021A5:000021A5-000021A7.lns:8:33 | 『荒田集落代表　新村晃』 | 'Arata Settlement Representative　Ko Niimura.' (U+3000 kept) | ASCII space | signature layout (CORE A layout alignment); soft row | yes [SUPERSEDED 2026-12-15: 晃 = Akira (ruby あきら), shipped text now says Akira; OWNER-RULINGS O-79]
 000021A5:000021A5-000021A7.lns:8:81 | 1本だろうが千本だろうが | "one tree or a thousand" | "1 tree or 1,000" | NUMBER RULE: count under ten in words; 千 is a spoken kanji number | yes
 000021A5:000021A5-000021A7.lns:8:39, 8:66 | この薬 (Shinozaki) | "this drug" | "this medicine" | the same 薬 later reads 「あの薬は、人間が手を出すべきものではない」 (000021B7:8:15); one word throughout | yes
 000021AB:000021AB-000021AD.lns:8:7-9 | でも、これでいいのだ。/ あらゆるものには因果がある。/ … | present ("But this is as it should be." / "Everything has its cause and effect.") after two past cells | past | judgment and general truth (Q1087 a / c); one flip in the box; 因果 = "cause and effect", kept distinct from Goto's 因果律 credo | yes
@@ -1492,14 +1492,14 @@ labels (00001C68, 00001C7B, 0000198D, 000019C5, 00001AC7, 00001AD8, 00001B3B, 00
 000021BD:000021BF:75-88 | トミは第三世代の少女。/ あれがあるから…贄となる。 | past throughout ("It was because of her that those infected with Droga turned into cherry trees...") | present for the mechanism | one tense per box (box closes on 考えたのだ, past reasoning) | yes
 000021BD:000024BC:93 | 彼女たちが犠牲となったおかげで | It was thanks to their sacrifice | those women's sacrifice | the plural's gender is not carried; age unknown, so neither "women" nor "girls" is supplied | yes
 000021BD:all bullets (000021BF:45, 48; 000024BC:135, 138) | ・ bullets | kept, soft rows | ASCII | STYLE BULLET GLYPH / CORE A 「・」 row; rulings-P19 SIDE pre-ruling | no
-000021C3:000021C5:171 | <STYLE ID="6" RUBY="しにがみ">晃さん</STYLE> | Ko-san with the ruby tag kept; row しにがみ<TAB>shinigami in patch/ruby-000021C3.tsv | drop the ruby | a double reading that carries meaning (STYLE ENGLISH RUBY); 死神 = shinigami lock; see QSIDE3A-02 | yes
-000021C3:000021C5:60, 66 | 晃さんたち | Ko-san and his mother | Ko-san and the others | grammar fill: the two deaths are known from 0000219F; "the others" misreads for two people | yes
+000021C3:000021C5:171 | <STYLE ID="6" RUBY="しにがみ">晃さん</STYLE> | Ko-san with the ruby tag kept; row しにがみ<TAB>shinigami in patch/ruby-000021C3.tsv | drop the ruby | a double reading that carries meaning (STYLE ENGLISH RUBY); 死神 = shinigami lock; see QSIDE3A-02 | yes [SUPERSEDED 2026-12-15: 晃 = Akira (ruby あきら), shipped text now says Akira; OWNER-RULINGS O-79]
+000021C3:000021C5:60, 66 | 晃さんたち | Ko-san and his mother | Ko-san and the others | grammar fill: the two deaths are known from 0000219F; "the others" misreads for two people | yes [SUPERSEDED 2026-12-15: 晃 = Akira (ruby あきら), shipped text now says Akira; OWNER-RULINGS O-79]
 000021C3:000021C5:94 | 死月妖花はもう、詰んだのだ。 | Shigatsu Youka has already been checkmated. | Shigatsu Youka is finished. | the shogi image kept as the English idiom of the same weight | yes
 000021C3:000021C5:23-32 | 書き記す / 後世に伝えるのだ (non-past intentions inside a past box) | "I would set down..." / "I would pass on..." | present | one tense per box | yes
 000021C9:000021CB:77 | はっはっは！ | Hahaha! | Hah hah hah! (the Kotaro GLOSSARY row) | the P19 SIDE pre-ruling fixes this line's wording | yes
 000021C9:line16:43 | 「そういうことだ。 | "Exactly. | - | replay row (00001092-0000109E:203), shipped words pasted in this file's tags | no
 000021C9:line16:47 | <STYLE ID="1">ふっふっふ、</STYLE>君<STYLE ID="1">も… | Heh heh heh. </STYLE>You<STYLE ID="1">, too, have only that much intelligence, after all." | - | the unstyled 君 kept as the unstyled "You"; ふっふっふ = "heh heh heh" GLOSSARY row (the Goddess via Ko's body), capitalised at sentence start | yes
-000021C9:line16:132-136 | それが私の――／晃さんの――／荒田の人間たちの願いだから――。 | Because that is my― / Ko-san's― / the people of Arata's wish― | the wish of me / of Ko-san / of the people of Arata | possessive chain keeps 願い last and the three cells as split | yes
+000021C9:line16:132-136 | それが私の――／晃さんの――／荒田の人間たちの願いだから――。 | Because that is my― / Ko-san's― / the people of Arata's wish― | the wish of me / of Ko-san / of the people of Arata | possessive chain keeps 願い last and the three cells as split | yes [SUPERSEDED 2026-12-15: 晃 = Akira (ruby あきら), shipped text now says Akira; OWNER-RULINGS O-79]
 000021C9:000021CB:60, 77 | leading U+3000 inside a quoted turn | kept (soft rows) | ASCII | STYLE Q1801 | no
 000021C9:line12:13 | この集落の全ての人間を殺す | Kill every human in this settlement | - | the P19 SIDE pre-ruling wording; no punctuation, as printed | no
 000021CF:000021CF-000021D1.lns:249 | 『金崎 勉』 (ruby かねざきつとむ) | 'Tsutomu Kanezaki' (also 555, 558, 697, 855, 858, 1125 and "Kanezaki-san" 536) | "Tsutomu Kanesaki" (GLOSSARY, reading assumed) | the source's own ruby reads kanezaki; P18 rule: ruby beats the read-through; the ruby-residue space dropped | yes, one regex

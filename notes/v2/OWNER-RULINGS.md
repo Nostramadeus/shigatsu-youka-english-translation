@@ -90,3 +90,10 @@ check against O-04 ("would this make stiff English?") and O-10.
 | O-77 | EARLY-REACHABLE SIDE CONTENT (chatter, commentary, reference/document bodies, encyclopedia/profile rows) that a player can open within parts 1-3 MUST be translated before the friends build counts as done; the owner does not want "why isn't this translated". | 2026-09-26 20:05 |
 | O-74a | AMENDED: section/arc titles stay ROMANIZED and carry the literal meaning in square brackets: "Meicho Arc [Clear Proof]". | 2026-09-26 20:15 |
 | O-58a | Date form: "April 8" (numeral, no ordinal suffix) wins; 45+ shipped lines already use it. Supersedes the "April 8th" wording in O-58. (Fable, uniformity) | 2026-09-26 21:20 |
+
+## F. Owner rulings 2026-12-15 (player report: three names; work/bugs-2026-12-15/)
+| id | ruling (owner's words, condensed) | date |
+|---|---|---|
+| O-78 | Restaurant ザッハ = "Xahha" everywhere: "Xahha is the official spelling, fix all Zahha occurrences". The author letters the sign that way in the original exterior art (背景/ザッハ夜, ザッハ夕方, プリズン/ザッハ外観). The reading stays in a note where the text talks about the sound (0000085D-00001AED.lns:141). Supersedes the Zahha lock (V013, V146). | 2026-12-15 |
+| O-79 | 新村晃 = "Akira Niimura" (ruby あきら) everywhere, the side tales included (they said Ko, a pass-1 guess). | 2026-12-15 |
+| O-80 | 立木三日 = "Mika Tachiki" (ruby みか) in pictures too (the nameplate and the navigator help panel still said Mikka). | 2026-12-15 |
