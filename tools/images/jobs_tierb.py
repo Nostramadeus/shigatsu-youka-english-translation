@@ -85,7 +85,7 @@ TUT_MAP_LABELS = [
     ("中央公園", (295, 133, 354, 155), ["Chuo Park"], "R", 420),
     ("元木学習塾", (150, 194, 224, 217), ["Motoki", "Cram School"], "R", 231),
     ("元木警察署", (241, 195, 316, 217), ["Motoki Police Station"], "R", 440),
-    ("ザッハ35号店", (438, 263, 522, 285), ["Zahha Store", "No. 35"], "R", 519),
+    ("ザッハ35号店", (438, 263, 522, 285), ["Xahha Store", "No. 35"], "R", 519),
     ("レボハイツ", (453, 303, 522, 325), ["Revo Heights"], "L", 519),
 ]
 
@@ -256,7 +256,7 @@ JOBS = [
          mode="func", func=_tut_map_labels, chain=True,
          items=[(W + "チュートリアル場所.gal", None)],
          wording="tsv-en/事典場所.tsv 表示名 (Goto Home, Motoki High School, Chuo Park, Motoki Cram School, "
-                 "Motoki Police Station, Zahha Store No. 35, Revo Heights)",
+                 "Motoki Police Station, Xahha Store No. 35, Revo Heights)",
          note="owner-approved 2026-11-20 (work/feedback-20261120/pictures/edit/REVIEW.html); see TUT_MAP_LABELS"),
     dict(id="word-tut-caption", screen="encyclopedia tutorial mock screens (caption)", style="gothic",
          erase="inpaint", chain=True, mask_color=[0, 110, 0, 110, 0, 110], box=[0, 0, 108, 34], textbox=[4, 4, 100, 30],
@@ -341,7 +341,7 @@ JOBS = [
                 ("View a synopsis", [14, 64, 222, 92]), (": Right-click a scenario node (played scenarios only)", [228, 64, 674, 114]),
                 ("Scroll the screen fast", [14, 118, 222, 146]), (": Hold the Ctrl button down", [228, 118, 674, 146]),
                 ("Go to the scenario in focus", [14, 172, 318, 200]), (": Left-click an empty place", [324, 172, 674, 200]),
-                ("Call Mikka Tachiki", [14, 200, 318, 228]), (": Right-click an empty place", [324, 200, 674, 228]),
+                ("Call Mika Tachiki", [14, 200, 318, 228]), (": Right-click an empty place", [324, 200, 674, 228]),
                 ("Shortcut to the references", [14, 246, 340, 272]), (": R button", [346, 246, 674, 272]),
                 ("Shortcut to the encyclopedia", [14, 272, 340, 298]), (": D button", [346, 272, 674, 298]),
                 ("Shortcut to chatter", [14, 298, 340, 324]), (": T button", [346, 298, 674, 324]),

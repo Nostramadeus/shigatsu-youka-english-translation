@@ -53,7 +53,7 @@ JOBS = [
          protect=[[684, 470, 748, 540]],
          note="each word erased (red mask inside its box, inpainted) and re-set in its own box; the pink heart stays"),
     dict(id="notice-guide-nameplate", screen="notices (guide name plate)", style="serif", erase="flat",
-         items=[(S + "立木三日プレート.gal", "Mikka Tachiki")], wording="GLOSSARY.tsv (Mikka Tachiki, provisional)",
+         items=[(S + "立木三日プレート.gal", "Mika Tachiki")], wording="GLOSSARY.tsv (Mika Tachiki, fixed; FIX1-D1; 2026-12-15 picture fix)",
          note="furigana line dropped"),
     # ---- title menu ---------------------------------------------------------------------------------------------
     dict(id="title-menu", screen="title menu", style="brush", erase="inpaint", caps=True,

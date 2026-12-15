@@ -1616,7 +1616,7 @@ R83 = [[10, 7, 475, 27], [16, 32, 550, 52], [16, 58, 679, 79], [16, 83, 336, 104
        [9, 648, 763, 668], [8, 699, 402, 719], [8, 724, 656, 745], [10, 752, 378, 770], [8, 776, 207, 796],
        [16, 802, 326, 822], [16, 827, 541, 848], [12, 853, 763, 873], [8, 879, 207, 899]]
 T83 = [
-    "Summary of what I heard from Ojisan! at Zahha", "・Niimura-senpai's father already died 12 years ago.",
+    "Summary of what I heard from Ojisan! at Xahha", "・Niimura-senpai's father already died 12 years ago.",
     "・He fell to his death trying to get a balloon Kogori-senpai let go of (his neck was pierced by a fence)",
     "・No sign of foul play at all. Many witnesses.", "Putting the above together with the present situation...",
     "・Niimura-senpai has been lying to Kogori-senpai all along (she hid her father's death!)",
@@ -2236,7 +2236,7 @@ L93M += [("Campaign Ticket", [8, 943, 322, 972], dict(_TK93, erase=[[20, 944, 28
          ("Until Shiyo 790, March 31", [8, 974, 322, 1005], dict(_TK93, erase=[[14, 975, 295, 1004]])),
          ("30% OFF everything!!", [8, 1006, 322, 1037], dict(_TK93, erase=[[64, 1006, 243, 1036]])),
          ("Always at your dinner table", [428, 920, 792, 948], dict(_BR93, erase=[[429, 920, 710, 948]])),
-         ("Family Restaurant Zahha", [428, 949, 792, 977], dict(_BR93, erase=[[429, 949, 716, 976]])),
+         ("Family Restaurant Xahha", [428, 949, 792, 977], dict(_BR93, erase=[[429, 949, 716, 976]])),
          ("156-1 Nagaminedai, Motoki-cho, Sawa Prefecture", [428, 977, 792, 1006],
           dict(_BR93, erase=[[428, 977, 718, 1006]]))]
 _S3 = {"max_size": 14, "color": "#222222"}
@@ -2339,7 +2339,7 @@ JOBS += [
     {"id": "ref93-head", "screen": "reference 93 detail", "style": "rounded", "mode": "lines", "erase": "inpaint",
      "mask_grow": 4, "color": "#0a0505", "new": True, "note": "restaurant opening flyer",
      "items": [(D + "rrr93/0.gal", "")],
-     "lines": [("The famous Zahha opens store No. 35!!", [50, 44, 750, 97],
+     "lines": [("The famous Xahha opens store No. 35!!", [50, 44, 750, 97],
                 {"max_size": 40, "align": "center", "mask_color": [0, 90, 0, 80, 0, 70], "erase": [[68, 46, 732, 95]]}),
                ("Motoki-cho's first family restaurant!!", [50, 101, 750, 154],
                 {"max_size": 40, "align": "center", "mask_color": [0, 90, 0, 80, 0, 70], "erase": [[68, 103, 732, 152]]})]},
@@ -2347,7 +2347,7 @@ JOBS += [
      "chain": True, "mask_grow": 7, "color": "#ffff1e", "stroke": 3, "stroke_color": "#9a3c00", "new": True,
      "note": "restaurant opening flyer", "items": [(D + "rrr93/0.gal", "")],
      "lines": [(t, b, {"max_size": 58, "align": "center", "mask_color": [215, 255, 170, 255, 0, 150], "erase": [e]})
-               for t, b, e in [("Zahha Store No. 35", [120, 212, 680, 287], [198, 215, 602, 284]),
+               for t, b, e in [("Xahha Store No. 35", [120, 212, 680, 287], [198, 215, 602, 284]),
                                ("Shiyo 790, March 12 (Fri.)", [20, 290, 780, 366], [50, 293, 745, 363]),
                                ("Open from 18:00!!", [90, 368, 710, 444], [110, 371, 701, 441])]]},
     {"id": "ref93-body", "screen": "reference 93 detail", "style": "gothic", "mode": "lines", "erase": "inpaint",
