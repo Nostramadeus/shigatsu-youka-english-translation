@@ -36,6 +36,43 @@ KEEP = {'live.dll', 'Readme.txt', 'save.dat', 'SS', 'README-EN.txt'}
 EXTRAS = ('README-EN.txt', 'README-BEFORE-PLAYING.txt', 'README-ABOUT-JUMPSCARES.txt',
           'README-UNGARBLED-ENCYCLOPEDIA-TEXT.txt', 'Play (fullscreen).cmd')
 
+# 2026-12-16 (owner): optional add-on folder in the zip, "Japanese points pace". Points = characters read x the arc's
+# whole-number multiplier (column ポイント倍率100 of 編.tsv, patch/pointmul.py); English text has ~2.35x the characters,
+# so English players earn ~2x the points. The add-on is the shipped 編.tsv with lower multipliers: per arc
+# old x (Japanese arc income / English arc income) for a player who reads everything (Fable estimate 2026-12-16,
+# AI-HANDOFF.md). Only these 8 cells differ; the integer formula is unchanged and every value is smaller, so the
+# overflow bound of patch/pointmul.py still holds. Built from the shipped table at zip time, so it always matches.
+PACE_DIR = 'OPTIONAL - Japanese points pace'
+PACE_README = 'README-OPTIONAL-JAPANESE-POINTS-PACE.txt'
+PACE_OLD = {'0': '175', '1': '200', '2': '200', '3': '250', '4': '250', '5': '500', '6': '5000', '7': '500'}
+PACE_NEW = {'0': '100', '1': '105', '2': '110', '3': '132', '4': '129', '5': '227', '6': '3237', '7': '240'}
+
+
+def pace_table(raw):
+    """The add-on 編.tsv bytes: raw (CP932) with column ポイント倍率100 swapped from PACE_OLD to PACE_NEW per ID.
+    Refuses if the shipped values are not exactly PACE_OLD or any other byte would change."""
+    text = raw.decode('cp932')
+    nl = '\r\n' if '\r\n' in text else '\n'
+    lines = text.split(nl)
+    if nl.join(lines).encode('cp932') != raw:
+        sys.exit('REFUSING: 編.tsv does not round-trip through CP932')
+    head = lines[0].split('\t')
+    idc, col = head.index('ID'), head.index('ポイント倍率100')
+    seen = set()
+    for i in range(1, len(lines)):
+        if not lines[i]:
+            continue
+        cells = lines[i].split('\t')
+        key = cells[idc]
+        if PACE_OLD.get(key) != cells[col] or key in seen:
+            sys.exit(f'REFUSING: 編.tsv row {i} (ID {key!r}, ポイント倍率100 {cells[col]!r}) is not the expected value; update PACE_OLD/PACE_NEW')
+        seen.add(key)
+        cells[col] = PACE_NEW[key]
+        lines[i] = '\t'.join(cells)
+    if seen != set(PACE_OLD):
+        sys.exit(f'REFUSING: 編.tsv has IDs {sorted(seen)}, expected {sorted(PACE_OLD)}')
+    return nl.join(lines).encode('cp932')
+
 
 def md5(p):
     return hashlib.md5(p.read_bytes()).hexdigest()
@@ -50,12 +87,12 @@ def ship_entries():
     return out
 
 
-def zip_entry(archive, source, name):
+def zip_entry(archive, source, name, data=None):
     entry = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
     entry.create_system = 3
     entry.external_attr = 0o100644 << 16
     entry.compress_type = zipfile.ZIP_DEFLATED
-    archive.writestr(entry, source.read_bytes())
+    archive.writestr(entry, source.read_bytes() if data is None else data)
 
 
 def main(argv):
@@ -95,7 +132,7 @@ def main(argv):
         if pending:
             sys.exit('REFUSING to package: ship-list files are missing')
         # 2026-12-06: a missing player README is an error, not a silent skip
-        missing = [e for e in EXTRAS if e.startswith('README-') and not (ROOT / 'patch' / e).exists()]
+        missing = [e for e in EXTRAS + (PACE_README,) if e.startswith('README-') and not (ROOT / 'patch' / e).exists()]
         if missing:
             sys.exit(f'REFUSING to package: patch/ is missing {missing}')
         # 2026-12-06: the built tables must pass the mojibake check (six People cells stay garbled as in the original)
@@ -111,6 +148,9 @@ def main(argv):
                 f = ROOT / 'patch' / extra
                 if f.exists():
                     zip_entry(z, f, extra)
+            hen = WORK / 'データベース' / '編.tsv'
+            zip_entry(z, hen, f'{PACE_DIR}/データベース/編.tsv', pace_table(hen.read_bytes()))
+            zip_entry(z, ROOT / 'patch' / PACE_README, f'{PACE_DIR}/{PACE_README}')
         print('zip:', out, out.stat().st_size, 'bytes')
     return 0
 

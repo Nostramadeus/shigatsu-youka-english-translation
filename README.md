@@ -26,7 +26,19 @@
 > I left the points as they are on purpose. A single-player game should not need other players to show you all of
 > its content, and in English there are few people to compare notes with.
 >
-> **If you want the intended pace, spend only about half of your points.** The rest stays saved for later.
+> **Want the Japanese pace?** Use the optional add-on right below.
+
+### Optional add-on: Japanese points pace
+
+The patch zip has a folder `OPTIONAL - Japanese points pace`. It brings the points back to about the Japanese pace,
+with nothing to count or write down.
+
+1. Copy the `データベース` folder that is inside it into the game folder (next to the exe). Choose "Replace" for `編.tsv`.
+2. Start the game. From then on each arc pays about what it pays in Japanese.
+
+- Saves keep working. Points you already have stay.
+- Copy it again after every patch update: a new patch puts the normal file back. To undo, unzip the patch again.
+- It changes only the 8 per-arc point multipliers in `編.tsv`. No game script is touched.
 
 Good to know:
 - **Boxes instead of letters?** Set Windows' system locale to Japanese (or run the exe through Locale Emulator) and add the Japanese language pack.
