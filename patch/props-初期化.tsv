@@ -1,3 +1,8 @@
 # FIX1 2026-09-26 (F13): text log box (ノベルシステム/シナリオ回想/初期化.lsb idx 59). NOTE the basename 初期化 is shared
 # with ノベルシステム/システムメニュー/初期化.lsb; lsb_prop checks the old value, so a wrong file fails loudly.
-59	PR_FONTCHANGEABLED	-	0
+# 59	PR_FONTCHANGEABLED	-	0     (OFF since 2026-12-17, see below)
+# 2026-12-17 OFF (player report "the backlog keeps cutting off"; FABLE-DECISION.md rung 3): the Text Log counts its rows
+# in the default history format made at game start (■初期化 idx 94-95, wide). Drawn narrow, it showed a few rows, then
+# blank space, and missed the newest lines. Making the stored format narrow did not change the stored layout (hidden
+# tests 2026-12-17: idx 94 flag 0 + face; FormatHist on the drawn box at open), so the Text Log is back to the
+# original box: wide letters, every row present. Do not turn this back on without a long-scroll test (T1-T6).
