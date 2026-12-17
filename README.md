@@ -40,9 +40,10 @@ with nothing to count or write down.
 - Copy it again after every patch update: a new patch puts the normal file back. To undo, unzip the patch again.
 - It changes only the 8 per-arc point multipliers in `編.tsv`. No game script is touched.
 
-**Spoilers without the add-on.** Letter references only appear once you reach their scene. Report references and side
-tales do not wait for the story: they unlock by how many letters and reports you have finished. With English points you
-can reach many of them several arcs early, and some of them answer mysteries the main story only answers later.
+**Spoilers without the add-on.** Letter references only appear once you reach their scene, and report references and
+side tales unlock in a fixed order as you finish letters and reports. So the story still limits all of them. But with
+English points you can afford every letter as soon as it appears, so you reach more report references and side tales,
+earlier, than a Japanese player usually would. Some of them answer mysteries the main story only answers later.
 If you want to avoid that, use the add-on, or leave report references and side tales for later.
 
 Good to know:
