@@ -4,6 +4,13 @@
 
 ![Translation status](status.svg)
 
+> [!NOTE]
+> ## 🆕 Update 2026-12-17: the scroll-up log is fixed
+> The Text Log could show only a few lines and then blank space, or miss the newest lines. That was our patch, not the
+> game. Also: **the mouse wheel opens the original quick log again**, and the **Up arrow** opens the full Text Log.
+> Letters in both logs are spaced wide, as in the original. Unzip over the old patch; saves keep working.
+> Thanks to the player who reported it.
+
 **Known Japanese leftovers (on purpose).** Some original artwork remains: the original cropped reference previews, Japanese flashing red background text, title logos, a handwritten signature, unsolved puzzle pieces of the report puzzles that carry no extra writing (their solved page is in English; the 18 sheets with a handwritten note over the page are translated), and narrow edge-on or unreadable incidental art. The previews and red backgrounds retain the original game's artwork and atmosphere; readable reference documents are translated separately. In one screen, a "Gimmick" header such as 移動 (move) also stays Japanese because the game uses that text as file names; Help explains the mechanic in English. These exceptions are not evidence that every unmodified image is textless.
 
 **Played through in English.** Every line was checked against the Japanese by a second AI pass, and a player has finished the whole game in English, reporting bugs along the way that went into the patches. Anything that reads oddly, open an issue with a screenshot.
@@ -52,14 +59,83 @@ game and enjoyed it, and never mentioned being spoiled or learning things in the
 Our own read of the texts found that some report references touch on things the main story explains later. If you want
 to be extra careful, use the add-on, or leave report references for later.
 
+<details>
+<summary><b>Spoilers (titles and arcs only): when each report reference and side tale is safe to read (click to open)</b></summary>
+
+From our own read of each text against the main story; a cautious estimate, not the author's word. "Arc 6" means: after you finish that arc.
+
+**Report references**
+
+| No. | Title | Safe to read after |
+|---:|---|---|
+| 1 | Orders to Analyze Droga | Arc 6 (True Jusatsu) |
+| 2 | Arata Settlement Survey Findings | Arc 6 (True Jusatsu) |
+| 3 | Comparison of Methods of Use | Arc 6 (True Jusatsu) |
+| 4 | Test Report on Droga Administration Experiments | Arc 6 (True Jusatsu) |
+| 5 | Side Effects of Droga | Arc 6 (True Jusatsu) |
+| 6 | Experiments in Creating Precognitives | Arc 6 (True Jusatsu) |
+| 7 | Conditions for Creating Precognitives | Arc 6 (True Jusatsu) |
+| 8 | Trauma in the Second Generation | Arc 6 (True Jusatsu) |
+| 9 | Constituents of Droga | Arc 6 (True Jusatsu) |
+| 10 | On the Native Habitat of the Arata Cherry | Arc 6 (True Jusatsu) |
+| 11 | Extending the Generations | Arc 6 (True Jusatsu) |
+| 12 | Change in Research Policy | Arc 6 (True Jusatsu) |
+| 13 | Post-Mortem of the Third Generation | Arc 6 (True Jusatsu) |
+| 14 | Old Records and the Green-Eye Curse-Killing | Arc 6 (True Jusatsu) |
+| 15 | Past Events in the Arata Settlement | Arc 8 (Eden no Sakura) |
+| 16 | The Arata Incident | Arc 6 (True Jusatsu) |
+| 17 | The Descent of the Goddess | Arc 6 (True Jusatsu) |
+| 18 | The Goddess Verde | Arc 6 (True Jusatsu) |
+| 19 | Fourth Generation Experiments | Arc 6 (True Jusatsu) |
+| 20 | A Study of Arata Cherry Propagation | Arc 6 (True Jusatsu) |
+| 21 | Methods of Suppressing the Urge to Kill | Arc 6 (True Jusatsu) |
+| 22 | Treating the Curse-Killing | Arc 6 (True Jusatsu) |
+| 23 | The Role of the Spores | Arc 6 (True Jusatsu) |
+| 24 | How the Eyes Turn Green | Arc 6 (True Jusatsu) |
+| 25 | The Fourth Generation | Arc 6 (True Jusatsu) |
+| 26 | Three Characteristics | Arc 8 (Eden no Sakura) |
+| 27 | The Purpose of Falsificacao | Arc 6 (True Jusatsu) |
+| 28 | External Release of the Reports | Arc 6 (True Jusatsu) |
+
+**Side tales**
+
+| No. | Title | Safe to read after |
+|---:|---|---|
+| 1 | The Life of an Accomplished Woman: The Dream | any time |
+| 2 | The Life of an Accomplished Woman: The Meeting | Arc 1 (Jusatsu) |
+| 3 | The Life of an Accomplished Woman: Farewell | Arc 2 (Meicho) |
+| 4 | The Life of an Accomplished Woman: A Heavy Heart | Arc 2 (Meicho) |
+| 5 | The Life of an Accomplished Woman: A Light Heart | Arc 2 (Meicho) |
+| 6 | The Life of an Accomplished Woman: The Current | Arc 2 (Meicho) |
+| 7 | The Life of an Accomplished Woman: Longing | Arc 2 (Meicho) |
+| 8 | The Life of an Accomplished Woman: A Pipe Dream | Arc 2 (Meicho) |
+| 9 | The Life of an Accomplished Woman: Resolve | Arc 2 (Meicho) |
+| 10 | The Life of an Accomplished Woman: Her True Face | Arc 2 (Meicho) |
+| 11 | The Life of an Accomplished Woman: Full-Fledged | Arc 3 (Wabigoto) |
+| 12 | The Life of an Accomplished Woman: The Mission | Arc 4 (Shigatsu) |
+| 13 | The Life of an Accomplished Woman: Suspicion | Arc 6 (True Jusatsu) |
+| 14 | The Life of an Accomplished Woman: The Secret | Arc 6 (True Jusatsu) |
+| 15 | The Life of an Accomplished Woman: The Threat | Arc 6 (True Jusatsu) |
+| 16 | The Life of an Accomplished Woman: Accepting Contradiction | Arc 6 (True Jusatsu) |
+| 17 | The Life of an Accomplished Woman: The Tide of the Times | Arc 6 (True Jusatsu) |
+| 18 | The Life of an Accomplished Woman: The Conditions | Arc 6 (True Jusatsu) |
+| 19 | The Life of an Accomplished Woman: Anxiety and Hope | Arc 6 (True Jusatsu) |
+| 20 | The Life of an Accomplished Woman: 6 Years | Arc 6 (True Jusatsu) |
+| 21 | The Life of an Accomplished Woman: The Truth | Arc 6 (True Jusatsu) |
+| 22 | The Life of an Accomplished Woman: The Finishing Touch | Arc 8 (Eden no Sakura) |
+| 23 | The Life of an Accomplished Woman: The Dream's End | Arc 8 (Eden no Sakura) |
+| 24 | The Life of an Accomplished Woman: His Wish | Arc 8 (Eden no Sakura) |
+| 25 | The One Who Learned Everything | Arc 9 (Eigo Kaiki) |
+
+</details>
+
 Good to know:
 - **Boxes instead of letters?** Set Windows' system locale to Japanese (or run the exe through Locale Emulator) and add the Japanese language pack.
 - **An optional timed encyclopedia screamer exists.** `README-ABOUT-JUMPSCARES.txt` explains its trigger and the game's own switch. That switch is not a promise that all later sudden pictures or loud sounds are disabled.
 - **Do not use the game's own full-screen button** (second button on the toolbar). It resizes every other window. Use Magpie instead: `README-BEFORE-PLAYING.txt` in the zip explains it.
-- **Reading back old lines: scroll the mouse wheel up (or press the Up arrow key).** Both open the game's Text Log
-  screen (the same one as the log button or right-click menu → Text Log), which reads normally in English. Scroll down
-  to the newest line and give the wheel one more notch down to close it and return to the story. (Thanks to the player
-  who reported it.)
+- **Reading back old lines.** Scroll the mouse wheel up: recent lines step back inside the text box, one per notch
+  (the game's own quick log); scroll down past the newest line to return. For a full page, press the Up arrow key or the
+  log button; at its bottom, one more notch down closes it.
 - **Do not look the game up online.** Store pages and wikis spoil its length and structure in the first paragraph.
 - **Updating the patch:** unzip the new one over the old. Saves keep working.
 - **Japanese text left somewhere?** Screenshot it (Win+Shift+S) and open an issue here.
