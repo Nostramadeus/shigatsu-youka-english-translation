@@ -10,6 +10,9 @@ Why this exists
 This folder brings the points back to about the Japanese pace. It is optional: without it the
 game plays normally, just with more points.
 
+Nothing is locked for good: with or without this folder you can open every point-locked
+reference in the end. It only changes when.
+
 How to use it
 1. Open this folder ("OPTIONAL - Japanese points pace").
 2. Copy the データベース folder that is inside it into the game folder

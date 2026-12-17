@@ -20,11 +20,14 @@
 > The game pays points for the characters you read. English needs about **2.3 times** as many characters as Japanese
 > for the same scene, so you earn far more points than a Japanese player does.
 >
-> The author meant points to run short: the in-game guide says you cannot unlock every point-spending reference,
-> and suggests comparing notes with other players who unlocked different ones.
+> The author meant points to run short: the in-game guide says you will probably not be able to unlock every
+> point-spending reference as you play, and suggests comparing notes with other players who unlocked different ones.
 >
 > I left the points as they are on purpose. A single-player game should not need other players to show you all of
 > its content, and in English there are few people to compare notes with.
+>
+> **Nothing is locked for good.** With or without the add-on you can open every point-locked reference in the end.
+> The add-on only changes when.
 >
 > **Want the Japanese pace?** Use the optional add-on right below.
 
@@ -40,11 +43,14 @@ with nothing to count or write down.
 - Copy it again after every patch update: a new patch puts the normal file back. To undo, unzip the patch again.
 - It changes only the 8 per-arc point multipliers in `編.tsv`. No game script is touched.
 
-**Spoilers without the add-on.** Letter references only appear once you reach their scene, and report references and
-side tales unlock in a fixed order as you finish letters and reports. So the story still limits all of them. But with
-English points you can afford every letter as soon as it appears, so you reach more report references and side tales,
-earlier, than a Japanese player usually would. Some of them answer mysteries the main story only answers later.
-If you want to avoid that, use the add-on, or leave report references and side tales for later.
+**Spoilers without the add-on: probably fine.** Letter references only appear once you reach their scene, and report
+references and side tales unlock in a fixed order as you finish letters and reports, so the story still limits all of
+them. With English points you can afford every letter as soon as it appears, so you reach more report references and
+side tales, earlier, than a Japanese player usually would.
+How much that matters: one player read every reference as soon as it unlocked, with the English patch, finished the
+game and enjoyed it, and never mentioned being spoiled or learning things in the wrong order (we did not ask directly).
+Our own read of the texts found that some report references touch on things the main story explains later. If you want
+to be extra careful, use the add-on, or leave report references for later.
 
 Good to know:
 - **Boxes instead of letters?** Set Windows' system locale to Japanese (or run the exe through Locale Emulator) and add the Japanese language pack.
