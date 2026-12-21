@@ -22,6 +22,20 @@
    Unzip EVERYTHING in it into the game folder, next to `死月妖花～四月八日～.exe`. Overwrite when asked.
 3. **Start the exe.** That is it. No game file is modified; the engine loads the loose English files.
 
+> [!WARNING]
+> ### 🛠️ Common issue: "Install the game again", a black screen, or a garbled exe name
+> This happens when Windows is not set to Japanese for older programs. The game then cannot open files with
+> Japanese names, and most patch files have Japanese names.
+>
+> **✅ Fix that worked for a player: [Locale Emulator](https://github.com/xupefei/Locale-Emulator).** Install it,
+> then right-click the game exe > Locale Emulator > Run in Japanese. No restart needed.
+> - **Exe name garbled after unzipping** (something like `ÄÇîÄùdë...`)? Rename it to `game.exe` first. That is fine.
+> - Renaming alone is not enough: the Japanese game starts, but the patch cannot load, so you get a black screen.
+> - Other option: set Windows' system locale to Japanese (Settings > Time & language > Language & region >
+>   Administrative language settings > Change system locale), restart, then unzip the game again. One player said
+>   this did not help them, so try Locale Emulator first.
+> - **"Checksum error" while unzipping the patch?** Download the zip again. The zip on GitHub tests clean.
+
 > [!IMPORTANT]
 > ### ⚖️ Points: English gives you about twice as many as Japanese
 > The game pays points for the characters you read. English needs about **2.3 times** as many characters as Japanese
