@@ -29,3 +29,33 @@ for idx in (192, 266):
     print(f'fix-0000227A: idx {idx} date keeps its spaces: {p}')
 key_at_dblocate([(203, 'Calc'), (275, 'Calc')], 'fix-0000227A')(s)
 open(dst, 'wb').write(s.to_lsb())
+
+# translate-all 2026-12: the slot description セーブ内容 (scope 3, kept in save.dat) of a slot written by an older patch or by the
+# Japanese game holds "自責(新ルート)" and "7189/11243字(63.94%)". New slots are written in English (labels idx 155 / 159); old ones are
+# turned into English at the four draw sites, so the saved text itself is never touched and an English text passes unchanged.
+from livemaker.lsb.core import OpeData, OpeDataType, OpeFuncType, Param, ParamType  # noqa: E402
+
+s = LMScript.from_file(dst)
+OLD = {2: ('(新ルート)', ' (New Route)'), 4: ('字(', ' characters\r\n(')}   # two lines: one line is 270-290 px, the slot has 225
+S, V = ParamType.Str, ParamType.Var
+for idx, name, col in ((195, 'タイトル名', 2), (269, 'タイトル名', 2), (197, '読了率', 4), (271, '読了率', 4)):
+    p = s.commands[idx]['Calc']
+    if any(e.name == '____90' for e in p.entries):
+        print(f'fix-0000227A: idx {idx} already reads old slots')
+        continue
+    want = 'SetProp("%s" ++ スロット, 50, セーブ内容[スロット - 1][%d])' % (name, col)
+    if str(p) != want:
+        sys.exit(f'fix-0000227A: idx {idx} is {p}, expected {want}')
+    k = [i for i, e in enumerate(p.entries) if e.type.name == 'To' and e.name == '____4']
+    if len(k) != 1:
+        sys.exit(f'fix-0000227A: idx {idx}: no single value entry')
+    jp, en = OLD[col]
+    src_op = p.entries[k[0]].operands[0].value            # ____d_5 = the array cell
+    p.entries[k[0]:k[0] + 1] = [
+        OpeData(type=OpeDataType.To, name='____90', operands=[Param(value=jp, type=S)]),
+        OpeData(type=OpeDataType.To, name='____91', operands=[Param(value=en, type=S)]),
+        OpeData(type=OpeDataType.Func, name='____92', func=OpeFuncType.StringReplace, operands=[
+            Param(value=src_op, type=V), Param(value='____90', type=V), Param(value='____91', type=V)]),
+        OpeData(type=OpeDataType.To, name='____4', operands=[Param(value='____92', type=V)])]
+    print(f'fix-0000227A: idx {idx} draws old slots in English')
+open(dst, 'wb').write(s.to_lsb())

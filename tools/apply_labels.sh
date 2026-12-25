@@ -23,6 +23,9 @@ if [ -n "$map" ]; then
   PYTHONUTF8=1 uv run --no-project --with pylivemaker python tools/lsb_strings.py apply "work/$rel" "work/$rel" "$map"
 fi
 base=$(basename "$rel" .lsb)
+# 2026-12 translate-all: ノベルシステム/システムメニュー/初期化.lsb shares its basename with the Text Log's シナリオ回想/初期化.lsb,
+# whose props-初期化.tsv / fix-初期化.py must not touch it. It uses its own names (fix-システムメニュー_初期化.py).
+case "$rel" in ノベルシステム/システムメニュー/初期化.lsb) base="システムメニュー_初期化";; esac
 if [ -f "patch/extra-maps-$base.txt" ]; then
   while read -r extra; do
     extra=$(printf '%s' "$extra" | tr -d '\r')

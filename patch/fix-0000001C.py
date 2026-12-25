@@ -258,3 +258,24 @@ print('fix-0000001C: X4 whole-number part of 全体進行率 in the >= 22 test a
 done, already = xf.date_space(s2, [(4029, 'Calc', 'Calc')], 'fix-0000001C')
 print('fix-0000001C: X5 space between day and hour at idx 4029 (%d rewritten, %d already fixed)' % (done, already))
 open(dst, 'wb').write(s2.to_lsb())
+
+
+# ---- translate-all 2026-12: idx 1646 drew an object's internal name ------------------------------------------------
+# The caption was GetProp(@Sender, 1) ++ " can be started from just before its branch. ": property 1 is the clicked picture's
+# PARENT OBJECT NAME ("シナリオ選択背景"), so the sentence began with a Japanese identifier (the original does the same).
+from livemaker.lsb.core import OpeData, OpeDataType, Param, ParamType  # noqa: E402
+
+s9 = LMScript.from_file(dst)
+p9 = s9.commands[1646]['PR_TEXT']
+W9 = ('GetProp(@Sender, 1) ++ " can be started from just before its branch. "',      # after the label map
+      'GetProp(@Sender, 1) ++ "を分岐直前から開始することができます。 "')                  # the original (tests run this file alone)
+N9 = 'This route can be started from just before its branch. '
+if str(p9) == '"%s"' % N9:
+    print('fix-0000001C: idx 1646 already fixed')
+elif s9.commands[1646].type.name != 'Caption' or str(p9) not in W9:
+    sys.exit('fix-0000001C: idx 1646 is %s' % p9)
+else:
+    p9.entries = [OpeData(type=OpeDataType.To, name='____0', operands=[Param(value=N9, type=ParamType.Str)]),
+                  OpeData(type=OpeDataType.To, name='____arg', operands=[Param(value='____0', type=ParamType.Var)])]
+    open(dst, 'wb').write(s9.to_lsb())
+    print('fix-0000001C: idx 1646 no longer draws an object name')
