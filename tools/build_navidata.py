@@ -30,6 +30,8 @@ so the connector-line lookups keep matching the object names. The 罫線 columns
 tsv-en itself because no script ever reads them from the database (0 `DBGetStr("罫線…")` game-wide, checked
 2026-09-26); this file is their only consumer.
 
+2026-12-25 (translate-all): tsv-en now holds the English titles in 罫線1-6 too (same map); the map leaves them as they are, output unchanged.
+
 The 連番 10000 terminator row is dropped: the original .txt does not have it (218 data rows vs the tsv's 219).
 
 HARD GATES (exit 1)
