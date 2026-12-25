@@ -17,9 +17,10 @@ SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'work/images/gal'
 FILES = {
     'グラフィック/システム/裏ルート決定.lcm': [
         (('裏', (325, -43, 325, -43), 600), ('Hidden', (325, 157, 325, 157), 200)),          # 600 px wide like 裏, same centre
-        (('裏', (-61, -166, -61, 200), 600), ('Hidden', (-61, 34, -61, 400), 200)),
-        (('ルート', (325, -200, -300, -200), 600), ('Route', (325, -200, -300, -200), 600)),  # 1500 px of 1800, slides as before
-        (('ルート', (-878, -66, -300, -66), 600), ('Route', (-878, -66, -300, -66), 600)),
+        (('裏', (-61, -166, -61, 200), 600), ('Hidden', (20, 34, 20, 400), 200)),              # x 20: at -61 the H was cut (seen in the game)
+        (('ルート', (325, -200, -300, -200), 600), ('Route', (630, -40, 5, -40), 380)),        # 600 px showed only "Rou" with its top cut;
+                                                                                              # 380 = 950 px, whole word on screen when the slide ends, same travel
+        (('ルート', (-878, -66, -300, -66), 600), ('Route', (-573, 44, 5, 44), 380)),
         (('裏ルート', (-22, 113, -22, 113), 280), ('Hidden Route', (27, 173, 27, 173), 160)),  # the resting title: 906 px, centred
     ],
     'グラフィック/イラスト/実況/実況演出.lcm': [
